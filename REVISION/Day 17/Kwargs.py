@@ -6,18 +6,18 @@ Write a function called calculate_marks(**kwargs).
 3. Ignore non-mark details such as name and college.
 4. Return the total.'''
 
-# print("===== Total marks =====")
+print("===== Total marks =====")
 
-# def calculate_marks(**kwargs):
-#     total = 0
+def calculate_marks(**kwargs):
+    total = 0
 
-#     for key, value in kwargs.items():
-#         if key not in ("name","college"):
-#             total += value
+    for key, value in kwargs.items():
+        if key not in ("name","college"):
+            total += value
 
-#     return total
+    return total
 
-# print(calculate_marks(name="Naveen",college="KLU",Python=85,Java=90,DBMS=80))
+print(calculate_marks(name="Naveen",college="KLU",Python=85,Java=90,DBMS=80))
 
 
 '''Problem 2: Find the highest mark
@@ -28,20 +28,20 @@ Write a function called calculate_marks(**kwargs).
 4. Do not use max().
 5. Return the highest mark.'''
 
-# print("===== Highest mark =====")
+print("===== Highest mark =====")
  
-# def highest_mark(**kwargs):
-#   highest = None
+def highest_mark(**kwargs):
+  highest = None
 
-#   for key, value in kwargs.items():
-#     if key not in ("name", "college"):
-#       if highest is None or value > highest:
-#         highest = value
+  for key, value in kwargs.items():
+    if key not in ("name", "college"):
+      if highest is None or value > highest:
+        highest = value
 
-#   return highest
+  return highest
 
-# result = highest_mark(name="Rohan", college="VNIT", math=85, science=92, english=78)
-# print(result)
+result = highest_mark(name="Rohan", college="VNIT", math=85, science=92, english=78)
+print(result)
 
 
 '''Problem 3: Find the Lowest Mark
@@ -52,19 +52,19 @@ Write a function called calculate_marks(**kwargs).
 - Do not use min().
 - Return the lowest mark.'''
 
-# print("===== Lowest =====")
+print("===== Lowest =====")
 
-# def lowest_mark(**kwargs):
-#     lowest = None
+def lowest_mark(**kwargs):
+    lowest = None
     
-#     for key, value in kwargs.items():
-#         if key not in ("name", "college"):
-#             if lowest is None or value < lowest:
-#                 lowest = value
+    for key, value in kwargs.items():
+        if key not in ("name", "college"):
+            if lowest is None or value < lowest:
+                lowest = value
                 
-#     return lowest 
+    return lowest 
 
-# print(lowest_mark(name="Rohan",college="VNIT",math=85,science=92,english=78))            
+print(lowest_mark(name="Rohan",college="VNIT",math=85,science=92,english=78))            
 
 
 '''Problem 4 :Count Subjects Above 80
@@ -77,19 +77,19 @@ def count_subjects_above_80(**kwargs):
 4. Use a loop and counter.
 5. Do not use len() or other shortcuts.'''
 
-# print("===== Count subjects =====")
+print("===== Count subjects =====")
 
-# def count_subjects_above_80(**kwargs):
-#     count = 0 
+def count_subjects_above_80(**kwargs):
+    count = 0 
     
-#     for key ,value in kwargs.items():
-#         if key not in ("name", "college"):
-#             if value > 80:
-#                 count +=1
+    for key ,value in kwargs.items():
+        if key not in ("name", "college"):
+            if value > 80:
+                count +=1
             
-#     return count        
+    return count        
 
-# print(count_subjects_above_80(name="Rohan",college="VNIT",math=85,science=92,english=78,computer=80))        
+print(count_subjects_above_80(name="Rohan",college="VNIT",math=85,science=92,english=78,computer=80))        
             
             
 '''Problem 5: Generate Student Marks Summary
