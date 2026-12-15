@@ -7,16 +7,16 @@ Write a function called deposit() that:
 2. Adds 2000 to the existing balance.
 3. Prints the updated balance.'''
 
-# print("===== Balance update =====")
-# balance = 5000
+print("===== Balance update =====")
+balance = 5000
 
-# def deposit():
-#     global balance
-#     balance = balance + 2000
+def deposit():
+    global balance
+    balance = balance + 2000
 
-# deposit()
+deposit()
 
-# print("Updated balance",balance)
+print("Updated balance",balance)
 
 
 '''Problem 2: Bank Withdrawal
@@ -28,16 +28,16 @@ Create a function called withdraw(amount) that:
 2. Subtracts the withdrawal amount from the balance.
 3. Prints the updated balance.'''
 
-# print("===== Withdrawal =====")
-# balance = 7000
+print("===== Withdrawal =====")
+balance = 7000
 
-# def withdraw(amount):
-#     global balance
+def withdraw(amount):
+    global balance
     
-#     balance -= amount
-#     print("Updated balance:",balance)
+    balance -= amount
+    print("Updated balance:",balance)
 
-# withdraw(2500)    
+withdraw(2500)    
 
 
 '''Problem 3 — Deposit and Withdrawal System
@@ -52,25 +52,25 @@ Perform these operations in order:
 - Withdraw ₹3,000.
 - Print the final balance.'''
 
-# print("===== Deposit and withdrawal system =====")
-# balance = 10000
+print("===== Deposit and withdrawal system =====")
+balance = 10000
 
-# def deposit(amount):
-#     global balance
-#     balance += amount
-#     return balance
+def deposit(amount):
+    global balance
+    balance += amount
+    return balance
 
-# def withdraw(amount):
-#     global balance
-#     balance -= amount
-#     return balance    
+def withdraw(amount):
+    global balance
+    balance -= amount
+    return balance    
 
-# balance_after_deposit = deposit(2000)   
-# balance_after_withdraw = withdraw(3000)  
+balance_after_deposit = deposit(2000)   
+balance_after_withdraw = withdraw(3000)  
 
-# print("After Deposit: ₹",balance_after_deposit)
-# print("After withdrawal: ₹",balance_after_withdraw)
-# print("Final Balance: ₹",balance)   
+print("After Deposit: ₹",balance_after_deposit)
+print("After withdrawal: ₹",balance_after_withdraw)
+print("Final Balance: ₹",balance)   
 
 
 '''Problem 4: Add a Withdrawal Condition
@@ -90,21 +90,21 @@ Test these two cases separately:
 1. withdraw(2000) → balance becomes ₹3,000.
 2. withdraw(6000) → print Insufficient Balance.'''
 
-# print("===== Bank system =====")
-# balance = 5000
+print("===== Bank system =====")
+balance = 5000
 
-# def withdraw(amount):
-#     global balance
+def withdraw(amount):
+    global balance
     
-#     if amount <= balance:
-#         balance -= amount
-#     else:
-#         print("Insufficent balance") 
+    if amount <= balance:
+        balance -= amount
+    else:
+        print("Insufficent balance") 
     
-#     return balance
+    return balance
 
-# print("Updated balance:",withdraw(2000))    
-# print("Updated balance:",withdraw(6000))           
+print("Updated balance:",withdraw(2000))    
+print("Updated balance:",withdraw(6000))           
 
 
 '''Problem 5: Mini ATM System
