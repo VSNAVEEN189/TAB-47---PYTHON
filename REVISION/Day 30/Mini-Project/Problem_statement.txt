@@ -1,0 +1,113 @@
+Employee Management System
+Problem statement
+
+Build a Python-based system that can:
+- Store employee details.
+- Manage different employee roles.
+- Calculate salaries.
+- Display employee information.
+- Validate salary updates.
+
+Concept	We'll use it
+
+Encapsulation- Protect employee salary
+Inheritance- Developer and Manager inherit Employee
+super()- Reuse parent constructor
+Method overriding- Different role-specific details
+Polymorphism- Same method, different outputs
+Abstraction- Define a common employee structure
+
+
+Project structure
+Develop it in five stages:
+1. Build the parent Employee class.
+2. Add Developer and Manager child classes.
+3. Implement salary calculation and method overriding.
+4. Introduce polymorphism to manage different employees through one function.
+5. Test the complete system and improve validation.
+
+
+
+----------Problem 1 – Create the parent class
+Let's start with the foundation.
+
+Create an abstract class named Employee.
+Requirements:
+1. Import ABC and abstractmethod.
+2. Make Employee inherit from ABC.
+3. Create a constructor __init__() accepting:
+    - name
+    - employee_id
+    - salary
+4. Store these as instance attributes.
+5. Make salary a private attribute using __salary.
+6. Create a getter method called get_salary().
+7. Create a setter method called set_salary(new_salary) that accepts only positive salary values.
+8. Declare an abstract method called calculate_salary().---------------
+
+
+
+----------Problem 2 – Create the Developer class
+Apply inheritance and super().
+
+Create a child class called Developer that inherits from Employee.
+Requirements:
+1. Accept name, employee_id, salary, and programming_language.
+2. Use super() to initialize the parent attributes.
+3. Store programming_language as an instance attribute.
+4. Implement the abstract method calculate_salary().
+5. For now, simply return the employee's current salary using get_salary().---------
+
+----------Problem 3 – Create the Manager class
+Introduce another employee role.
+
+Create a Manager class that also inherits from Employee.
+Requirements:
+1. Accept name, employee_id, salary and team_size.
+2. Use super() to initialize the parent attributes.
+3. Store team_size as an instance attribute.
+4. Implement calculate_salary() by returning get_salary().
+5. Create a Manager object and display its details.--------------
+
+
+
+---------------Problem 4 – Method overriding
+Currently, both Developer and Manager return the basic salary.
+
+Introduce different salary calculations:
+- Developer: Basic salary + ₹5,000 bonus.
+- Manager: Basic salary + ₹10,000 bonus.
+Your task:
+Modify only the calculate_salary() methods.
+
+return self.get_salary()+10000, return self.get_salary()+5000 -------------
+
+
+
+
+------------- Problem 5 – Polymorphism using one function
+Now let's avoid calling each employee separately.
+
+Create a function:def display_salary(employee):
+
+Then pass both developer and manager objects to this function.-------------
+
+
+
+--------Problem 6 – Salary validation
+
+Create a Developer object and attempt these salary updates using set_salary():
+1. Update salary to ₹50,000.
+2. Update salary to ₹0.
+3. Update salary to -₹5,000.
+4. Display the final salary using get_salary().
+Your task: Write the test code only. Don't modify your classes yet.----------
+
+
+
+-----------Problem 7 – Employee Collection
+
+Create a list called employees containing:
+- Your developer object.
+- Your manager object.
+Then use a for loop to call display_salary() for every employee in the list.------------
